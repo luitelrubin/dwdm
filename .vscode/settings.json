@@ -1,0 +1,15 @@
+// .vscode/settings.json
+{
+  // Use Black as the Python formatter
+  "python.formatting.provider": "black",
+
+  // Enable format on save
+  "editor.formatOnSave": true,
+
+  // Black configuration
+  "python.formatting.blackArgs": [
+    "--line-length",
+    "120",
+    "--skip-magic-trailing-comma"
+  ]
+}

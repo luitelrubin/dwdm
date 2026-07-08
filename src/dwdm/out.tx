@@ -1,0 +1,46 @@
+============================================================
+FREQUENT ITEMSETS
+============================================================
+{'Milk'}: support = 0.71 (5/7)
+{'Diaper'}: support = 0.71 (5/7)
+{'Beer'}: support = 0.71 (5/7)
+{'Bread'}: support = 0.57 (4/7)
+{'Diaper', 'Beer'}: support = 0.57 (4/7)
+{'Milk', 'Bread'}: support = 0.43 (3/7)
+{'Diaper', 'Bread'}: support = 0.43 (3/7)
+{'Diaper', 'Milk'}: support = 0.43 (3/7)
+{'Milk', 'Beer'}: support = 0.43 (3/7)
+
+============================================================
+ASSOCIATION RULES
+============================================================
+{'Diaper'} -> {'Beer'}
+ Support: 0.57, Confidence: 0.80, Lift: 1.12
+
+{'Beer'} -> {'Diaper'}
+ Support: 0.57, Confidence: 0.80, Lift: 1.12
+
+{'Bread'} -> {'Milk'}
+ Support: 0.43, Confidence: 0.75, Lift: 1.05
+
+{'Bread'} -> {'Diaper'}
+ Support: 0.43, Confidence: 0.75, Lift: 1.05
+
+{'Milk'} -> {'Bread'}
+ Support: 0.43, Confidence: 0.60, Lift: 1.05
+
+{'Diaper'} -> {'Bread'}
+ Support: 0.43, Confidence: 0.60, Lift: 1.05
+
+{'Diaper'} -> {'Milk'}
+ Support: 0.43, Confidence: 0.60, Lift: 0.84
+
+{'Milk'} -> {'Diaper'}
+ Support: 0.43, Confidence: 0.60, Lift: 0.84
+
+{'Milk'} -> {'Beer'}
+ Support: 0.43, Confidence: 0.60, Lift: 0.84
+
+{'Beer'} -> {'Milk'}
+ Support: 0.43, Confidence: 0.60, Lift: 0.84
+

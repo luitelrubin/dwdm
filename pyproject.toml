@@ -1,0 +1,30 @@
+[project]
+name = "dwdm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Rubin", email = "rubinprasadluitel@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.3.0",
+    "nbconvert>=7.17.1",
+    "numpy>=2.0.2",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.6.1",
+]
+
+[project.scripts]
+dwdm = "dwdm:main"
+
+[build-system]
+requires = ["uv_build>=0.11.15,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.black]
+# Wider line length to reduce wrapping
+line-length = 120
+
+# Black doesn’t expose many knobs, but this helps keep code inline
+skip-magic-trailing-comma = true
